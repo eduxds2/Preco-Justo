@@ -1,0 +1,59 @@
+# ✈️ Preço Justo
+
+Plataforma web para **pesquisar, comparar e planejar viagens em um só lugar**: passagens aéreas, hospedagens, pacotes, aluguel de carros e seguro viagem.
+
+🔗 **Demonstração:** https://eduxds2.github.io/Preco-Justo/index.html
+
+> ⚠️ **Projeto acadêmico demonstrativo.** Os preços e as ofertas exibidos são ilustrativos. O projeto está em desenvolvimento.
+
+---
+
+## 🎯 Sobre o projeto
+
+Quem planeja uma viagem costuma pesquisar passagens, hospedagens e transporte em vários sites e apps diferentes, o que dá trabalho e dificulta saber o custo total. O Preço Justo nasceu para reunir essas opções em uma única plataforma, reduzindo o tempo de busca e facilitando a comparação de preços.
+
+Desenvolvido como **Projeto Integrador** do curso de Análise e Desenvolvimento de Sistemas (ADS) da **FATEC São Caetano do Sul**, em equipe de 5 pessoas, ao longo de seis semestres.
+
+O Preço Justo é um **agregador de informações**, não uma operadora de viagens.
+
+## ✅ O que já está no site
+
+- Página inicial com abas de pesquisa: voos, hospedagem, pacotes e carros
+- Campos de origem, destino, datas, passageiros e classe
+- Seções de ofertas em destaque, destinos populares, hospedagens e aluguel de carros
+- Seção de seguro viagem e perguntas frequentes
+- Página de login e página de cadastro de empresas parceiras
+- Layout responsivo
+
+## 🚧 Próximas etapas
+
+- Filtros por preço, localização, categoria e avaliação
+- Ordenação por menor preço, maior preço ou melhor avaliação
+- Comparação de passagens, hospedagens e veículos
+- Montagem do pacote de viagem com **valor total estimado**
+- Cadastro e autenticação de usuários com banco de dados
+- Integração com fontes externas de dados
+
+## 🛠️ Tecnologias
+
+- HTML
+- CSS
+- JavaScript
+- GitHub e GitHub Pages (hospedagem do protótipo)
+
+## ▶️ Como acessar
+
+Não precisa instalar nada. É só abrir o link:
+👉 **[Acessar o Preço Justo](https://eduxds2.github.io/Preco-Justo/index.html)**
+
+## 📄 Páginas
+
+| Página | Arquivo |
+|---|---|
+| Início | `index.html` |
+| Login | `login.html` |
+| Cadastro de empresas | `empresa-cadastro.html` |
+
+## 👥 Equipe
+
+Guilherme, Eduardo, Felipe, Lucca e Enzo, estudantes de ADS na FATEC São Caetano do Sul.
